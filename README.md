@@ -171,6 +171,13 @@ esp32-beginner-projects/
 └── LICENSE
 ~~~
 
+## Related projects and guides
+
+- Explore the [Arduino Uno R3 beginner projects](https://github.com/vayuyaan13/arduino-uno-beginner-projects) for foundational electronics and sensor experiments.
+- See the [Arduino ultrasonic sensor projects](https://github.com/vayuyaan13/arduino-ultrasonic-sensor-projects) repository for HC-SR04 examples that can also inform ESP32-based distance-monitoring projects.
+- Read the [ESP32 vs Arduino beginner comparison](https://vayuyaan.wordpress.com/2026/09/20/esp32-vs-arduino-which-board-is-best-for-beginners/) before choosing a board.
+- Visit the [Vayuyaan ESP32 development board guide](https://vayuyaan.com/blog/getting-started-with-esp32-development-board/) for a broader introduction.
+
 ## Troubleshooting
 
 ### ESP32 Board Does Not Appear
