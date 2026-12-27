@@ -217,6 +217,12 @@ https://vayuyaan.com/blog/getting-started-with-esp32-development-board/
 
 The guide covers ESP32 basics, board features, setup, and common development uses.
 
+## More ESP32 learning resources
+
+For a pin-by-pin explanation of ESP32 GPIO capabilities and voltage limits, see the [ESP32 GPIO pinout and voltage-safety guide on Webflow](https://vayuyaan.webflow.io/articles/esp32-gpio-pinout-voltage-safety). Check the exact board variant before wiring peripherals because pin availability and restrictions can differ.
+
+For another practical introduction to getting started with an ESP32 development board, see the [Vayuyaan WordPress.com setup guide](https://vayuyaan.wordpress.com/2025/05/30/getting-started-with-esp32-development-board/).
+
 ## Contributing
 
 Suggestions, corrections, project examples, and improvements are welcome.
